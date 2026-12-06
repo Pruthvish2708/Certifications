@@ -8,19 +8,21 @@ This repository contains my professional training and certification achievements
 - **Provider:** Sahjanand Associates – Advocate Saurabhkumar J. Patel
 - **Duration:** 30 May 2026 – 30 June 2026
 
-[View Certificate](./Professional-Certifications/Sahjanand%20Associates-Internship-Certificate.jpeg)
+![Sahjanand Associates Certificate](./Sahjanand%20Associates-Internship-Certificate.jpeg)
+
 ## 2. Ethical Hacking with AI – Cyber Security
 
 - **Provider:** Internshala
 - **Duration:** 14 June 2025 – 9 August 2025
 
-[View Certificate](./Professional-Certifications/Ethical%20Hacking%20with%20AI%20Training%20-%20Certificate%20-%20Internshala.pdf)
+[📄 View Ethical Hacking Certificate](./Ethical%20Hacking%20with%20AI%20Training%20-%20Certificate%20-%20Internshala.pdf)
+
 ## 3. Basics of Power BI Certification Course
 
 - **Provider:** Not specified
 - **Duration:** 8 May 2026 – 7 June 2026
 
-[View Certificate](./Professional-Certifications/Power%20BI-Internship-Certificate.jpeg)
+![Power BI Certificate](./Power%20BI-Internship-Certificate.jpeg)
 
 ---
 
