@@ -8,7 +8,7 @@ This repository contains my professional training and certification achievements
 - **Duration:** 30 May 2026 – 30 June 2026
 - **Certificate:** Digital Documentation and Legal Office Administration
 
-![Sahjanand Associates Certificate](Digital-Documentation-Legal-Office-Administration.jpeg)
+![Sahjanand Associates Certificate]("Sahjanand Associates-Internship-Certificate.jpeg")
 
 ## 2. Ethical Hacking with AI – Cyber Security
 
@@ -16,7 +16,7 @@ This repository contains my professional training and certification achievements
 - **Duration:** 14 June 2025 – 9 August 2025
 - **Certificate:** Ethical Hacking with AI
 
-[View Certificate](Ethical-Hacking-with-AI-Internshala.pdf)
+[View Certificate]("Ethical Hacking with AI Training - Certificate - Internshala.pdf")
 
 ## 3. Basics of Power BI Certification Course
 
@@ -24,6 +24,6 @@ This repository contains my professional training and certification achievements
 - **Duration:** 8 May 2026 – 7 June 2026
 - **Certificate:** Basics of Power BI
 
-![Power BI Certificate](Basics-of-Power-BI-Certificate.jpeg)
+![Power BI Certificate]("Power BI-Internship-Certificate.jpeg")
 
 **Note:** These certificates represent my learning and professional development.
